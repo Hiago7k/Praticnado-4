@@ -8,4 +8,10 @@ internal class Passageiro : Pessoa
     {
         QuantidadeBilhetes = quantidadebilhetes;   
     }
+
+    public void ExibirInformacoes()
+    {
+        Console.WriteLine($"Passageiro: {Nome} - {Idade} - Bilhets {QuantidadeBilhetes}");
+    }
+
 }
